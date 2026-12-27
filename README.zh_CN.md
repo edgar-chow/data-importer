@@ -1,8 +1,9 @@
 # Firefly III Data Importer — 简体中文（zh_CN）fork
 
-这是 [firefly-iii/data-importer](https://github.com/firefly-iii/data-importer) 的个人 fork，提供 Data Importer 的简体中文界面。
+> **非官方（Unofficial）**：这是个人维护的第三方 fork，与 Firefly III 官方团队无关，也未获官方认可或支持。
+> 上游维护者已明确表示 Data Importer 只提供英文界面（见 Discussion [#13400](https://github.com/orgs/firefly-iii/discussions/13400)）。请勿就本 fork 的汉化改动向官方提 issue。
 
-上游维护者已明确表示 Data Importer 只提供英文界面（见 Discussion [#13400](https://github.com/orgs/firefly-iii/discussions/13400)），因此本 fork 不向上游提交 PR，仅供自用。
+这是 [firefly-iii/data-importer](https://github.com/firefly-iii/data-importer) 的个人 fork，提供 Data Importer 的简体中文界面。
 
 ## 分支
 
